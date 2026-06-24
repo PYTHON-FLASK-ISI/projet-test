@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block titre %}Accueil — MonBlog{% endblock %}
+
+{% block contenu %}
+  <h1>Bienvenue sur MonBlog</h1>
+  <p>Le blog technique des étudiants L2 GL de l'ISI.</p>
+
+    {% for article in articles %}
+        {% include '_carte_article.html' %}
+        {% else %}
+        <p>Aucun article pour le moment.</p>
+    {% endfor %}
+
+{% endblock %}
